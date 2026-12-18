@@ -1,0 +1,51 @@
+{
+  "name": "skill-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency linter, token budget auditor, and trigger-collision detector for AI Agent Skills (SKILL.md, AGENTS.md, CLAUDE.md, .cursorrules).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "skill-lint": "./bin/skill-lint.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/skill-lint.mjs",
+    "test": "node --test test/skill-lint.test.mjs",
+    "lint:self": "node ./bin/skill-lint.mjs ./skills --strict --min-score 95"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "skill-md",
+    "agents-md",
+    "claude-code",
+    "cursor",
+    "cursorrules",
+    "antigravity",
+    "linter",
+    "token-budget",
+    "mcp",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gwarket-aaron/skill-lint.git"
+  },
+  "homepage": "https://github.com/Gwarket-aaron/skill-lint#readme",
+  "bugs": {
+    "url": "https://github.com/Gwarket-aaron/skill-lint/issues"
+  }
+}
